@@ -1,0 +1,178 @@
+{
+  "name": "My Gorilla Tag Mod List",
+  "updated": "2026-12-30",
+  "mods": [
+    {
+      "name": "BepInEx",
+      "author": "BepInEx team",
+      "description": "The mod loader. Every other mod needs this. Installed into the game folder.",
+      "category": "Core",
+      "repo": "BepInEx/BepInEx",
+      "asset": "BepInEx_win_x64_*.zip",
+      "version": "5.4.23.6",
+      "released": "2026-10-23",
+      "download_url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+      "install": "root",
+      "required": true
+    },
+    {
+      "name": "GorillaLibrary",
+      "author": "GorillaTagModdingHub",
+      "description": "General modding library lots of newer mods build on.",
+      "category": "Libraries",
+      "repo": "GorillaTagModdingHub/GorillaLibrary",
+      "asset": "GorillaLibrary*.dll",
+      "version": "1.1.1",
+      "released": "2026-12-20",
+      "download_url": "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.dll",
+      "extra_urls": [
+        "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.Wardrobe.dll"
+      ],
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "Utilla",
+      "author": "PixelCattt",
+      "description": "Lets you join modded rooms and adds custom game modes (maintained fork).",
+      "category": "Libraries",
+      "repo": "PixelCattt/Utilla",
+      "asset": "Utilla.dll",
+      "version": "2.0.0",
+      "released": "2026-09-10",
+      "download_url": "https://github.com/PixelCattt/Utilla/releases/download/v2.0.0/Utilla.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "ComputerInterface",
+      "author": "DecalFree",
+      "description": "Library that lets mods add screens to the in-game computer.",
+      "category": "Libraries",
+      "repo": "DecalFree/ComputerInterface",
+      "asset": "ComputerInterface-BepInEx.zip",
+      "version": "2.1.6",
+      "released": "2026-12-11",
+      "download_url": "https://github.com/DecalFree/ComputerInterface/releases/download/2.1.6/ComputerInterface-BepInEx.zip",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "GorillaShirts",
+      "author": "developer9998",
+      "description": "Wear custom shirts in game.",
+      "category": "Cosmetic",
+      "repo": "developer9998/GorillaShirts",
+      "asset": "GorillaShirts.dll",
+      "version": "2.4.10",
+      "released": "2026-11-18",
+      "download_url": "https://github.com/developer9998/GorillaShirts/releases/download/2.4.10/GorillaShirts.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "Bingus Nametags++",
+      "author": "Olibobs81",
+      "description": "Customizable nametags over players.",
+      "category": "Cosmetic",
+      "repo": "Olibobs81/BingusNametagsPlusPlus",
+      "asset": "*.BepInEx5.dll",
+      "version": "1.9.1",
+      "released": "2026-12-21",
+      "download_url": "https://github.com/Olibobs81/BingusNametagsPlusPlus/releases/download/1.9.1/BingusNametagsPlusPlus.BepInEx5.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "GorillaPad",
+      "author": "skaifrx",
+      "description": "Client-side smartwatch-style utility pad (PCVR).",
+      "category": "Utility",
+      "repo": "skaifrx/GorillaPad",
+      "asset": "GorillaPad.dll",
+      "version": "2.0",
+      "released": "2026-12-16",
+      "download_url": "https://github.com/skaifrx/GorillaPad/releases/download/v2.0/GorillaPad.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "FernWatch",
+      "author": "FernGT",
+      "description": "A wrist watch for Gorilla Tag.",
+      "category": "Utility",
+      "repo": "FernGT/FernWatch",
+      "asset": "FernWatch.dll",
+      "version": "1.7.0",
+      "released": "2026-12-30",
+      "download_url": "https://github.com/FernGT/FernWatch/releases/download/v1.7.0/FernWatch.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "ClearMic REMASTER",
+      "author": "xynzhere",
+      "description": "Cleans up your mic audio.",
+      "category": "Utility",
+      "repo": "xynzhere/ClearMic-REMASTER",
+      "asset": "*.dll",
+      "version": "1.3",
+      "released": "2026-12-01",
+      "download_url": "https://github.com/xynzhere/ClearMic-REMASTER/releases/download/CMR-v1.3/ClearMic.REMASTER.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "RainRemover",
+      "author": "kaidevelopment",
+      "description": "Removes rain. Press R to toggle.",
+      "category": "Utility",
+      "repo": "kaidevelopment/RainRemoverMod",
+      "asset": "RainRemoverMod.dll",
+      "version": "1.0.5",
+      "released": "2026-11-02",
+      "download_url": "https://github.com/kaidevelopment/RainRemoverMod/releases/download/v1.0.5/RainRemoverMod.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "MonkeFrames",
+      "author": "MonkeFrames",
+      "description": "Keyframe camera animation tool for making videos.",
+      "category": "Camera",
+      "repo": "MonkeFrames/MonkeFrames",
+      "asset": "MonkeFrames.zip",
+      "version": "2.2",
+      "released": "2026-12-06",
+      "download_url": "https://github.com/MonkeFrames/MonkeFrames/releases/download/2.2/MonkeFrames.zip",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "GPhys",
+      "author": "Gorilla-Physics",
+      "description": "Garry's Mod-style physics sandbox in Gorilla Tag.",
+      "category": "Gameplay",
+      "repo": "Gorilla-Physics/GPhys",
+      "asset": "GPhys.dll",
+      "version": "1.0",
+      "released": "2026-12-25",
+      "download_url": "https://github.com/Gorilla-Physics/GPhys/releases/download/1.0/GPhys.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "GorillaPhone",
+      "author": "itsreallyhex",
+      "description": "A phone you can grab, throw and take photos with (pre-release).",
+      "category": "Gameplay",
+      "repo": "itsreallyhex/GorillaPhone",
+      "asset": "GorillaPhone.dll",
+      "version": "0.1.0-pre.1",
+      "released": "2026-09-20",
+      "download_url": "https://github.com/itsreallyhex/GorillaPhone/releases/download/v0.1.0-pre.1/GorillaPhone.dll",
+      "dependencies": ["BepInEx"]
+    },
+    {
+      "name": "Magmarena Restored",
+      "author": "itay123458",
+      "description": "Brings back the old Magmarena through Forest. Private rooms only.",
+      "category": "Gameplay",
+      "repo": "itay123458/MagmarenaRestored",
+      "asset": "MagmarenaPrivate.dll",
+      "version": "0.1.0",
+      "released": "2026-10-28",
+      "download_url": "https://github.com/itay123458/MagmarenaRestored/releases/download/v0.1.0/MagmarenaPrivate.dll",
+      "dependencies": ["BepInEx"]
+    }
+  ]
+}
