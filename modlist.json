@@ -1,11 +1,11 @@
 {
-  "name": "My Gorilla Tag Mod List",
+  "name": "tmsp-ctrl's Gorilla Tag Mod List",
   "updated": "2026-12-30",
   "mods": [
     {
       "name": "BepInEx",
-      "author": "BepInEx team",
-      "description": "The mod loader. Every other mod needs this. Installed into the game folder.",
+      "author": "BepInEx",
+      "description": "The mod loader. Every other mod needs this.",
       "category": "Core",
       "repo": "BepInEx/BepInEx",
       "asset": "BepInEx_win_x64_*.zip",
@@ -14,33 +14,6 @@
       "download_url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
       "install": "root",
       "required": true
-    },
-    {
-      "name": "GorillaLibrary",
-      "author": "GorillaTagModdingHub",
-      "description": "General modding library lots of newer mods build on.",
-      "category": "Libraries",
-      "repo": "GorillaTagModdingHub/GorillaLibrary",
-      "asset": "GorillaLibrary*.dll",
-      "version": "1.1.1",
-      "released": "2026-12-20",
-      "download_url": "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.dll",
-      "extra_urls": [
-        "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.Wardrobe.dll"
-      ],
-      "dependencies": ["BepInEx"]
-    },
-    {
-      "name": "Utilla",
-      "author": "PixelCattt",
-      "description": "Lets you join modded rooms and adds custom game modes (maintained fork).",
-      "category": "Libraries",
-      "repo": "PixelCattt/Utilla",
-      "asset": "Utilla.dll",
-      "version": "2.0.0",
-      "released": "2026-09-10",
-      "download_url": "https://github.com/PixelCattt/Utilla/releases/download/v2.0.0/Utilla.dll",
-      "dependencies": ["BepInEx"]
     },
     {
       "name": "ComputerInterface",
@@ -52,127 +25,1694 @@
       "version": "2.1.6",
       "released": "2026-12-11",
       "download_url": "https://github.com/DecalFree/ComputerInterface/releases/download/2.1.6/ComputerInterface-BepInEx.zip",
-      "dependencies": ["BepInEx"]
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "GorillaShirts",
-      "author": "developer9998",
-      "description": "Wear custom shirts in game.",
-      "category": "Cosmetic",
-      "repo": "developer9998/GorillaShirts",
-      "asset": "GorillaShirts.dll",
-      "version": "2.4.10",
-      "released": "2026-11-18",
-      "download_url": "https://github.com/developer9998/GorillaShirts/releases/download/2.4.10/GorillaShirts.dll",
-      "dependencies": ["BepInEx"]
+      "name": "GorillaLibrary",
+      "author": "GorillaTagModdingHub",
+      "description": "Essential general-purpose Gorilla Tag library for modding the game with BepInEx, packed with...",
+      "category": "Libraries",
+      "repo": "GorillaTagModdingHub/GorillaLibrary",
+      "asset": [
+        "GorillaLibrary.dll",
+        "GorillaLibrary.Wardrobe.dll"
+      ],
+      "version": "1.1.1",
+      "released": "2026-12-20",
+      "download_url": "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.dll",
+      "extra_urls": [
+        "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.Wardrobe.dll"
+      ],
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "Bingus Nametags++",
-      "author": "Olibobs81",
-      "description": "Customizable nametags over players.",
-      "category": "Cosmetic",
-      "repo": "Olibobs81/BingusNametagsPlusPlus",
-      "asset": "*.BepInEx5.dll",
-      "version": "1.9.1",
-      "released": "2026-12-21",
-      "download_url": "https://github.com/Olibobs81/BingusNametagsPlusPlus/releases/download/1.9.1/BingusNametagsPlusPlus.BepInEx5.dll",
-      "dependencies": ["BepInEx"]
+      "name": "MonkeNotificationLib",
+      "author": "CrafterBotOfficial",
+      "description": "A simple plugin for the game Gorilla Tag that allows mods to quickly show the player information...",
+      "category": "Libraries",
+      "repo": "CrafterBotOfficial/MonkeNotificationLib",
+      "asset": "MonkeNotificationLib.dll",
+      "version": "1.1.0",
+      "released": "2026-02-23",
+      "download_url": "https://github.com/CrafterBotOfficial/MonkeNotificationLib/releases/download/1.1.0/MonkeNotificationLib.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "GorillaPad",
-      "author": "skaifrx",
-      "description": "Client-side smartwatch-style utility pad (PCVR).",
-      "category": "Utility",
-      "repo": "skaifrx/GorillaPad",
-      "asset": "GorillaPad.dll",
-      "version": "2.0",
-      "released": "2026-12-16",
-      "download_url": "https://github.com/skaifrx/GorillaPad/releases/download/v2.0/GorillaPad.dll",
-      "dependencies": ["BepInEx"]
+      "name": "Utilla",
+      "author": "PixelCattt",
+      "description": "A Gorilla Tag Mod that allows you to Join Modded Rooms and lets Developers Add various...",
+      "category": "Libraries",
+      "repo": "PixelCattt/Utilla",
+      "asset": "Utilla.dll",
+      "version": "2.0.0",
+      "released": "2026-09-10",
+      "download_url": "https://github.com/PixelCattt/Utilla/releases/download/v2.0.0/Utilla.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "FernWatch",
-      "author": "FernGT",
-      "description": "A wrist watch for Gorilla Tag.",
-      "category": "Utility",
-      "repo": "FernGT/FernWatch",
-      "asset": "FernWatch.dll",
-      "version": "1.7.0",
-      "released": "2026-12-30",
-      "download_url": "https://github.com/FernGT/FernWatch/releases/download/v1.7.0/FernWatch.dll",
-      "dependencies": ["BepInEx"]
+      "name": "Atlas Menu",
+      "author": "InoxiGtag",
+      "description": "The best gorilla tag mod menu",
+      "category": "Mod Menus",
+      "repo": "InoxiGtag/AtlasMenu",
+      "asset": "Atlas.Remade.dll",
+      "version": "14.2.0",
+      "released": "2026-10-25",
+      "download_url": "https://github.com/InoxiGtag/AtlasMenu/releases/download/V14.2.0/Atlas.Remade.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "ClearMic REMASTER",
-      "author": "xynzhere",
-      "description": "Cleans up your mic audio.",
-      "category": "Utility",
-      "repo": "xynzhere/ClearMic-REMASTER",
-      "asset": "*.dll",
-      "version": "1.3",
+      "name": "Bark Menu",
+      "author": "PixelCattt",
+      "description": "A Fun Mod Menu for Gorilla Tag.",
+      "category": "Mod Menus",
+      "repo": "PixelCattt/Bark-Menu",
+      "asset": "Pixels-Bark-Menu.dll",
+      "version": "1.9.0",
+      "released": "2026-04-13",
+      "download_url": "https://github.com/PixelCattt/Bark-Menu/releases/download/v1.9.0/Pixels-Bark-Menu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "BoolonxMenu",
+      "author": "boolonx",
+      "description": "Personal mod menu for Gorilla Tag.",
+      "category": "Mod Menus",
+      "repo": "boolonx/BoolonxMenu",
+      "asset": "BoolonxMenu.dll",
+      "version": "1.0.0",
+      "released": "2026-09-21",
+      "download_url": "https://github.com/boolonx/BoolonxMenu/releases/download/1.0.0/BoolonxMenu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Breeze",
+      "author": "Pugsluv3r",
+      "description": "Breeze gorilla tag mod menu",
+      "category": "Mod Menus",
+      "repo": "Pugsluv3r/Breeze",
+      "asset": "BreezeV3Quickpatch5.dll",
+      "version": "Randomupdate",
+      "released": "2026-06-04",
+      "download_url": "https://github.com/Pugsluv3r/Breeze/releases/download/Randomupdate/BreezeV3Quickpatch5.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ChudOS",
+      "author": "ASTRA228b",
+      "description": "ChudOS is a Gorilla Tag PCVR mod menu made by Astra. Open with Y in VR or H on PC.",
+      "category": "Mod Menus",
+      "repo": "ASTRA228b/ChudOS",
+      "asset": "ChudOS.dll",
+      "version": "0.1.7-beta.7",
       "released": "2026-12-01",
-      "download_url": "https://github.com/xynzhere/ClearMic-REMASTER/releases/download/CMR-v1.3/ClearMic.REMASTER.dll",
-      "dependencies": ["BepInEx"]
+      "download_url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.7-beta.7/ChudOS.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "RainRemover",
-      "author": "kaidevelopment",
-      "description": "Removes rain. Press R to toggle.",
-      "category": "Utility",
-      "repo": "kaidevelopment/RainRemoverMod",
-      "asset": "RainRemoverMod.dll",
+      "name": "external.lol",
+      "author": "leafiithecoder",
+      "description": "A Gorilla Tag mod menu based off of my old menu SharpZ.",
+      "category": "Mod Menus",
+      "repo": "leafiithecoder/external.lol",
+      "asset": "externallol.dll",
+      "version": "2.0.0",
+      "released": "2026-12-15",
+      "download_url": "https://github.com/leafiithecoder/external.lol/releases/download/2.0.0/externallol.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GreyServers",
+      "author": "solaristygit",
+      "description": "Grey Servers mod for Gorilla Tag",
+      "category": "Mod Menus",
+      "repo": "solaristygit/GreyServers",
+      "asset": "GreyServers.dll",
+      "version": "1.3.5",
+      "released": "2026-11-18",
+      "download_url": "https://github.com/solaristygit/GreyServers/releases/download/v1.3.5/GreyServers.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Haze Client",
+      "author": "Tideog",
+      "description": "My gtag mod menu is amazing.",
+      "category": "Mod Menus",
+      "repo": "Tideog/Haze-Client",
+      "asset": "HazeClient.dll",
       "version": "1.0.5",
-      "released": "2026-11-02",
-      "download_url": "https://github.com/kaidevelopment/RainRemoverMod/releases/download/v1.0.5/RainRemoverMod.dll",
-      "dependencies": ["BepInEx"]
+      "released": "2026-08-18",
+      "download_url": "https://github.com/Tideog/Haze-Client/releases/download/v1.0.5/HazeClient.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "MonkeFrames",
-      "author": "MonkeFrames",
-      "description": "Keyframe camera animation tool for making videos.",
-      "category": "Camera",
-      "repo": "MonkeFrames/MonkeFrames",
-      "asset": "MonkeFrames.zip",
-      "version": "2.2",
+      "name": "ii's Stupid Menu Reborn",
+      "author": "iimenu",
+      "description": "ii Stupid Menu Reborn. The best mod menu has made the best comeback.",
+      "category": "Mod Menus",
+      "repo": "iimenu/project",
+      "asset": "ii.Reborn.dll",
+      "version": "1.3.0.0",
+      "released": "2026-12-19",
+      "download_url": "https://github.com/iimenu/project/releases/download/1.3.0.0/ii.Reborn.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "J0kerClient",
+      "author": "J0kerModZ",
+      "description": "Gorilla Tag mod menu",
+      "category": "Mod Menus",
+      "repo": "J0kerModZ/J0kerClient-GorillaTag-Menu",
+      "asset": "J0kerClient_GTAG.dll",
+      "version": "1.0.1",
+      "released": "2026-07-24",
+      "download_url": "https://github.com/J0kerModZ/J0kerClient-GorillaTag-Menu/releases/download/v1.0.1/J0kerClient_GTAG.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Known System",
+      "author": "AnomalyMenu",
+      "description": "A system for gorilla tag mod menus that allows you to display *known* above peoples head if their...",
+      "category": "Mod Menus",
+      "repo": "AnomalyMenu/Known-System",
+      "asset": "Known-System.dll",
+      "version": "1.0.0",
+      "released": "2026-04-15",
+      "download_url": "https://github.com/AnomalyMenu/Known-System/releases/download/V1.0.0/Known-System.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Kova Menu",
+      "author": "christianzeigler101013-jpg",
+      "description": "Gorilla tag mod menu",
+      "category": "Mod Menus",
+      "repo": "christianzeigler101013-jpg/Kova-Menu-",
+      "asset": "Kova.Menu.dll",
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "download_url": "https://github.com/christianzeigler101013-jpg/Kova-Menu-/releases/download/1.0.0/Kova.Menu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Larry Menu",
+      "author": "larsblom123",
+      "description": "Free, open-source Gorilla Tag mod menu (BepInEx 5, PCVR): 60+ solo mods, 30 networked gamemodes...",
+      "category": "Mod Menus",
+      "repo": "larsblom123/larry-menu",
+      "asset": "LarryMenu.dll",
+      "version": "1.2.0",
+      "released": "2026-09-20",
+      "download_url": "https://github.com/larsblom123/larry-menu/releases/download/v1.2.0/LarryMenu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Minion Mods",
+      "author": "chillgt",
+      "description": "A Gorilla Tag Mod Menu",
+      "category": "Mod Menus",
+      "repo": "chillgt/Minion-Mods",
+      "asset": "Minion.Mods.dll",
+      "version": "1.0.1",
+      "released": "2026-12-21",
+      "download_url": "https://github.com/chillgt/Minion-Mods/releases/download/1.0.1/Minion.Mods.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Mudstuds Client",
+      "author": "Mudstud",
+      "description": "A simple client with in gorillatag has utility casting camera mod best of the best i promise",
+      "category": "Mod Menus",
+      "repo": "Mudstud/Mudstuds-client",
+      "asset": "Mudstud.s.Client.dll",
+      "version": "5.9.1",
+      "released": "2026-07-29",
+      "download_url": "https://github.com/Mudstud/Mudstuds-client/releases/download/5.9.1/Mudstud.s.Client.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Nebula Mod",
+      "author": "MiccoGTNebula",
+      "description": "Just a Gtag Mod Menu",
+      "category": "Mod Menus",
+      "repo": "MiccoGTNebula/NebulaGtag-Mod",
+      "asset": "NebulaMod.dll",
+      "version": "Mod",
+      "released": "2026-12-22",
+      "download_url": "https://github.com/MiccoGTNebula/NebulaGtag-Mod/releases/download/Mod/NebulaMod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "NothingMenu",
+      "author": "Sniffingtoes",
+      "description": "a gorilla tag mod menu",
+      "category": "Mod Menus",
+      "repo": "Sniffingtoes/NothingMenu",
+      "asset": "NothingMenu.dll",
+      "version": "1.5.0",
+      "released": "2026-07-19",
+      "download_url": "https://github.com/Sniffingtoes/NothingMenu/releases/download/1.5.0/NothingMenu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "NotMonk.Client",
+      "author": "NotMonk1",
+      "description": "A stupid Gorilla Tag mod menu",
+      "category": "Mod Menus",
+      "repo": "NotMonk1/NotMonk.Client",
+      "asset": "NotMonk.Client.dll",
+      "version": "2.2.6",
+      "released": "2026-12-17",
+      "download_url": "https://github.com/NotMonk1/NotMonk.Client/releases/download/2.2.6/NotMonk.Client.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "NXO Mod Menu",
+      "author": "Wyvern-Softworks",
+      "description": "A Gorilla Tag Mod Menu. 500+ mods.",
+      "category": "Mod Menus",
+      "repo": "Wyvern-Softworks/NXO-Mod-Menu",
+      "asset": "NXO.dll",
+      "version": "9.0",
+      "released": "2026-06-29",
+      "download_url": "https://github.com/Wyvern-Softworks/NXO-Mod-Menu/releases/download/v9.0/NXO.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Person Menu",
+      "author": "Conewareoffical",
+      "description": "Gorilla Tag Menu's Releases.",
+      "category": "Mod Menus",
+      "repo": "Conewareoffical/Person-Menu-",
+      "asset": "PersonMenu_*.dll",
+      "version": "Mods",
+      "released": "2026-12-22",
+      "download_url": "https://github.com/Conewareoffical/Person-Menu-/releases/download/Mods/PersonMenu_2.6.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Pixelyth Menu",
+      "author": "PixelCattt",
+      "description": "An Open-Source Mod Menu for Gorilla Tag with 2000+ Mods! (Formerly Seralyth & ii's Stupid Menu)",
+      "category": "Mod Menus",
+      "repo": "PixelCattt/Pixelyth-Menu",
+      "asset": "Pixelyth-Menu.dll",
+      "version": "9.2.0",
+      "released": "2026-11-22",
+      "download_url": "https://github.com/PixelCattt/Pixelyth-Menu/releases/download/v9.2.0/Pixelyth-Menu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Quantum Menu",
+      "author": "PhotonMenu",
+      "description": "a simple gorilla tag mod menu",
+      "category": "Mod Menus",
+      "repo": "PhotonMenu/Quantum-Menu",
+      "asset": "Quantum.dll",
+      "version": "QuantumX",
+      "released": "2026-12-17",
+      "download_url": "https://github.com/PhotonMenu/Quantum-Menu/releases/download/QuantumX/Quantum.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Rexon Mod Menu",
+      "author": "Wyvern-Softworks",
+      "description": "Rexon Mod Menu for Gorilla Tag.",
+      "category": "Mod Menus",
+      "repo": "Wyvern-Softworks/Rexon-Mod-Menu",
+      "asset": "compiled.zip",
+      "version": "yes",
+      "released": "2026-08-20",
+      "download_url": "https://github.com/Wyvern-Softworks/Rexon-Mod-Menu/releases/download/yes/compiled.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "RIFTIX Menu",
+      "author": "OMalley1112",
+      "description": "RIFTIX mod menu for Gorilla Tag",
+      "category": "Mod Menus",
+      "repo": "OMalley1112/RIFTIX-Menu",
+      "asset": "RIFTIX.dll",
+      "version": "1.3.16",
+      "released": "2026-11-20",
+      "download_url": "https://github.com/OMalley1112/RIFTIX-Menu/releases/download/v1.3.16/RIFTIX.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Seralyth Lighting",
+      "author": "digitalStrawHat",
+      "description": "Seralyth Menu plugin: ray traced and shaped shadows, god rays, light points and automatic sun/moon...",
+      "category": "Mod Menus",
+      "repo": "digitalStrawHat/Seralyth-Lighting",
+      "asset": "SeralythLighting.dll",
+      "version": "1.1.0",
+      "released": "2026-12-28",
+      "download_url": "https://github.com/digitalStrawHat/Seralyth-Lighting/releases/download/v1.1.0/SeralythLighting.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "SeralythReborn Menu",
+      "author": "loadedxfiending",
+      "description": "mod menu, for gorilla tag",
+      "category": "Mod Menus",
+      "repo": "loadedxfiending/SeralythReborn-Menu",
+      "asset": "SeralythReborn.dll",
+      "version": "SeralythV2",
+      "released": "2026-10-04",
+      "download_url": "https://github.com/loadedxfiending/SeralythReborn-Menu/releases/download/SeralythV2/SeralythReborn.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ShibaGT Genesis Reborn",
+      "author": "incharilla1",
+      "description": "gorilla tag mod menu open sourced",
+      "category": "Mod Menus",
+      "repo": "incharilla1/ShibaGT-Genesis-Reborn",
+      "asset": "ShibaGTGenesisReborn.dll",
+      "version": "1.17",
       "released": "2026-12-06",
-      "download_url": "https://github.com/MonkeFrames/MonkeFrames/releases/download/2.2/MonkeFrames.zip",
-      "dependencies": ["BepInEx"]
+      "download_url": "https://github.com/incharilla1/ShibaGT-Genesis-Reborn/releases/download/1.17/ShibaGTGenesisReborn.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Shizuku",
+      "author": "xenon-pl",
+      "description": "A no-nonsense mod menu for Gorilla Tag.",
+      "category": "Mod Menus",
+      "repo": "xenon-pl/Shizuku",
+      "asset": "Shizuku.dll",
+      "version": "1.1.1",
+      "released": "2026-08-03",
+      "download_url": "https://github.com/xenon-pl/Shizuku/releases/download/v1.1.1/Shizuku.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "solaris.lol",
+      "author": "n00bpwner681",
+      "description": "Gorilla tag copy mod menu, coded in C#",
+      "category": "Mod Menus",
+      "repo": "n00bpwner681/solaris.lol",
+      "asset": "solaris.lolV2.dll",
+      "version": "DEVBUILD",
+      "released": "2026-11-08",
+      "download_url": "https://github.com/n00bpwner681/solaris.lol/releases/download/DEVBUILD/solaris.lolV2.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Sparkend Monke Mod Menu",
+      "author": "KytraScript",
+      "description": "A small, kid-friendly mod menu for Gorilla Tag (Steam, BepInEx 5)",
+      "category": "Mod Menus",
+      "repo": "KytraScript/SparkendMonkeModMenu",
+      "asset": "SparkendMonkeModMenu.dll",
+      "version": "1.3.0",
+      "released": "2026-12-28",
+      "download_url": "https://github.com/KytraScript/SparkendMonkeModMenu/releases/download/v1.3.0/SparkendMonkeModMenu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Spectral",
+      "author": "saltybrand",
+      "description": "This is the spectral menu for Gorilla Tag",
+      "category": "Mod Menus",
+      "repo": "saltybrand/Spectral",
+      "asset": "SpectralV*.dll",
+      "version": "9.2.1",
+      "released": "2026-12-22",
+      "download_url": "https://github.com/saltybrand/Spectral/releases/download/9.2.1/SpectralV9-2-1.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Titled",
+      "author": "xfi0",
+      "description": "The best menu you will ever use",
+      "category": "Mod Menus",
+      "repo": "xfi0/Titled-Copies",
+      "asset": "Titled.dll",
+      "version": "1.8.1",
+      "released": "2026-08-29",
+      "download_url": "https://github.com/xfi0/Titled-Copies/releases/download/1.8.1/Titled.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "UltimateMenu",
+      "author": "MATTRAX64",
+      "description": "Useful GorillaTag Mod Menu for Content Creator",
+      "category": "Mod Menus",
+      "repo": "MATTRAX64/UltimateMenu",
+      "asset": "UltimateMenu.*.dll",
+      "version": "1.9.29",
+      "released": "2026-12-28",
+      "download_url": "https://github.com/MATTRAX64/UltimateMenu/releases/download/v1.9.29/UltimateMenu.v1.9.29.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Undefined",
+      "author": "ImudTrust-Projects",
+      "description": "This is a Gorilla Tag mod menu called \"Undefined\"",
+      "category": "Mod Menus",
+      "repo": "ImudTrust-Projects/Undefined",
+      "asset": "Undefined.dll",
+      "version": "1.0.4",
+      "released": "2026-10-09",
+      "download_url": "https://github.com/ImudTrust-Projects/Undefined/releases/download/V1.0.4/Undefined.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Vortex Menu",
+      "author": "drifterdagoober",
+      "description": "Gorilla Tag Mod Menu.",
+      "category": "Mod Menus",
+      "repo": "drifterdagoober/Vortex-Menu",
+      "asset": "VortexMenu.dll",
+      "version": "Menuv1",
+      "released": "2026-11-23",
+      "download_url": "https://github.com/drifterdagoober/Vortex-Menu/releases/download/Menuv1/VortexMenu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Zenith",
+      "author": "ovrcastvr",
+      "description": "A Gorilla Tag Menu",
+      "category": "Mod Menus",
+      "repo": "ovrcastvr/Zenith",
+      "asset": "Zenith.dll",
+      "version": "Relese",
+      "released": "2026-11-04",
+      "download_url": "https://github.com/ovrcastvr/Zenith/releases/download/Relese/Zenith.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ActionMonke",
+      "author": "poopoovr",
+      "description": "A mod for Gorilla Tag which places a little action figure of you on the computer table.",
+      "category": "Gameplay",
+      "repo": "poopoovr/ActionMonke",
+      "asset": "ActionMonke.dll",
+      "version": "1.0.1",
+      "released": "2026-11-05",
+      "download_url": "https://github.com/poopoovr/ActionMonke/releases/download/1.0.1/ActionMonke.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Backflip Mod",
+      "author": "gtgamingcpu-arch",
+      "description": "Backflip mod for Gorilla tag",
+      "category": "Gameplay",
+      "repo": "gtgamingcpu-arch/Backflip-mod",
+      "asset": "BackflipMod.dll",
+      "version": "1.0",
+      "released": "2026-07-09",
+      "download_url": "https://github.com/gtgamingcpu-arch/Backflip-mod/releases/download/v1.0/BackflipMod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Beyond Gorilla Fingers",
+      "author": "djmarsh13",
+      "description": "This is a gorilla tag mod that gives your gorilla tag player physical fingers like in beyond...",
+      "category": "Gameplay",
+      "repo": "djmarsh13/Beyond-Gorilla-Fingers",
+      "asset": "GorillaTagFingerPhysics.dll",
+      "version": "fullrelease",
+      "released": "2026-06-07",
+      "download_url": "https://github.com/djmarsh13/Beyond-Gorilla-Fingers/releases/download/fullrelease/GorillaTagFingerPhysics.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "FallMonke",
+      "author": "CrafterBotOfficial",
+      "description": "FallMonke is a plugin/mod for Gorilla Tag. It adds a whole new gamemode to Gorilla Tag, inspired...",
+      "category": "Gameplay",
+      "repo": "CrafterBotOfficial/FallMonke",
+      "asset": "FallMonke.zip",
+      "version": "1.1.2",
+      "released": "2026-01-30",
+      "download_url": "https://github.com/CrafterBotOfficial/FallMonke/releases/download/1.1.2/FallMonke.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "FNAF Jumpscare",
+      "author": "quoote",
+      "description": "BepInEx mod for Gorilla Tag with a chance to jumpscare while playing.",
+      "category": "Gameplay",
+      "repo": "quoote/FNAFJumpscare",
+      "asset": "FNAFJumpscare.dll",
+      "version": "1.0.0",
+      "released": "2026-05-14",
+      "download_url": "https://github.com/quoote/FNAFJumpscare/releases/download/1.0.0/FNAFJumpscare.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Gilla Gore",
+      "author": "yooblueyyy",
+      "description": "Gilla's gore as a mod for Gorilla Tag (BepInEx 5). Contains blood and gore.",
+      "category": "Gameplay",
+      "repo": "yooblueyyy/Gilla-Gore",
+      "asset": "GillaGore.zip",
+      "version": "1.1.0",
+      "released": "2026-12-23",
+      "download_url": "https://github.com/yooblueyyy/Gilla-Gore/releases/download/v1.1.0/GillaGore.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaHands",
+      "author": "CrafterBotOfficial",
+      "description": "A Gorilla Tag mod based on the movement from Mystic Hands by Lyneca.",
+      "category": "Gameplay",
+      "repo": "CrafterBotOfficial/GorillaHands",
+      "asset": "GorillaHands.dll",
+      "version": "1.0.3.1",
+      "released": "2026-05-02",
+      "download_url": "https://github.com/CrafterBotOfficial/GorillaHands/releases/download/1.0.3.1/GorillaHands.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaOG V2",
+      "author": "shlingusjambo-glitch",
+      "description": "Gorilla OG V2 (Mod) -- August 2023 Gorilla Tag restoration (BepInEx mod, GPL-3.0)",
+      "category": "Gameplay",
+      "repo": "shlingusjambo-glitch/GorillaOG-V2-Mod",
+      "asset": "GorillaOGV2-*-Release.zip",
+      "version": "1.0.0",
+      "released": "2026-09-22",
+      "download_url": "https://github.com/shlingusjambo-glitch/GorillaOG-V2-Mod/releases/download/v1.0.0/GorillaOGV2-v1.0.0-Release.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Poop Mod",
+      "author": "Admekk",
+      "description": "Adds pooping to Gorilla Tag. Press A.",
+      "category": "Gameplay",
+      "repo": "Admekk/GorillaTagPoopMod",
+      "asset": "GorillaPoopMod.dll",
+      "version": "PMOD",
+      "released": "2026-11-22",
+      "download_url": "https://github.com/Admekk/GorillaTagPoopMod/releases/download/PMOD/GorillaPoopMod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaTrials",
+      "author": "LapisGit",
+      "description": "Gorilla Tag mod that adds parkour trials. Inspired off of Orion Drift's parkour trials and...",
+      "category": "Gameplay",
+      "repo": "LapisGit/GorillaTrials",
+      "asset": "GorillaTrials.dll",
+      "version": "1.6.0-release",
+      "released": "2026-10-18",
+      "download_url": "https://github.com/LapisGit/GorillaTrials/releases/download/1.6.0-release/GorillaTrials.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
       "name": "GPhys",
       "author": "Gorilla-Physics",
-      "description": "Garry's Mod-style physics sandbox in Gorilla Tag.",
+      "description": "Basically Garry's mod in Gorilla Tag",
       "category": "Gameplay",
       "repo": "Gorilla-Physics/GPhys",
       "asset": "GPhys.dll",
       "version": "1.0",
       "released": "2026-12-25",
       "download_url": "https://github.com/Gorilla-Physics/GPhys/releases/download/1.0/GPhys.dll",
-      "dependencies": ["BepInEx"]
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
-      "name": "GorillaPhone",
-      "author": "itsreallyhex",
-      "description": "A phone you can grab, throw and take photos with (pre-release).",
+      "name": "GTag Poop Throw Mod",
+      "author": "lillythenova",
+      "description": "Smear and throw poop at people.",
       "category": "Gameplay",
-      "repo": "itsreallyhex/GorillaPhone",
-      "asset": "GorillaPhone.dll",
-      "version": "0.1.0-pre.1",
-      "released": "2026-09-20",
-      "download_url": "https://github.com/itsreallyhex/GorillaPhone/releases/download/v0.1.0-pre.1/GorillaPhone.dll",
-      "dependencies": ["BepInEx"]
+      "repo": "lillythenova/gtag-shit-mod",
+      "asset": "GTagShitMod.dll",
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "download_url": "https://github.com/lillythenova/gtag-shit-mod/releases/download/v1.0.1/GTagShitMod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GTLegacy Prehistoric",
+      "author": "Instel12",
+      "description": "A Gorilla Tag plugin that allows you to play versions with multiplayer. This version is for the...",
+      "category": "Gameplay",
+      "repo": "Instel12/GTLegacy.Prehistoric",
+      "asset": "GTLegacy.Prehistoric.dll",
+      "version": "1.0.0",
+      "released": "2026-10-25",
+      "download_url": "https://github.com/Instel12/GTLegacy.Prehistoric/releases/download/1.0.0/GTLegacy.Prehistoric.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "HandsFree",
+      "author": "lolcaf",
+      "description": "Hands Free is a BepInEx mod for the steam version of gorilla tag. (SteamVR only!) The mod is meant...",
+      "category": "Gameplay",
+      "repo": "lolcaf/HandsFree-GTag",
+      "asset": "BetterSteamMenu.dll",
+      "version": "1.0.0",
+      "released": "2026-10-14",
+      "download_url": "https://github.com/lolcaf/HandsFree-GTag/releases/download/1.0.0/BetterSteamMenu.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     },
     {
       "name": "Magmarena Restored",
       "author": "itay123458",
-      "description": "Brings back the old Magmarena through Forest. Private rooms only.",
+      "description": "Restores the old Magmarena in Gorilla Tag through Forest. Private rooms only. Requires BepInEx 5.",
       "category": "Gameplay",
       "repo": "itay123458/MagmarenaRestored",
       "asset": "MagmarenaPrivate.dll",
       "version": "0.1.0",
       "released": "2026-10-28",
       "download_url": "https://github.com/itay123458/MagmarenaRestored/releases/download/v0.1.0/MagmarenaPrivate.dll",
-      "dependencies": ["BepInEx"]
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkeGameModes",
+      "author": "pl2w",
+      "description": "A collection of custom gamemodes for Gorilla Tag.",
+      "category": "Gameplay",
+      "repo": "pl2w/MonkeGameModes",
+      "asset": [
+        "HotPotato.dll",
+        "TeamInfection.dll"
+      ],
+      "version": "1.0.1",
+      "released": "2026-07-17",
+      "download_url": "https://github.com/pl2w/MonkeGameModes/releases/download/v1.0.1/HotPotato.dll",
+      "extra_urls": [
+        "https://github.com/pl2w/MonkeGameModes/releases/download/v1.0.1/TeamInfection.dll"
+      ],
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkeRealism+",
+      "author": "kingofcrunchyroll",
+      "description": "This is a Fork of Zlothy's Monke Realism mod that adds Elbow Tracking",
+      "category": "Gameplay",
+      "repo": "kingofcrunchyroll/MonkeRealismPlus",
+      "asset": "MonkeRealism+.dll",
+      "version": "2.0.5",
+      "released": "2026-09-10",
+      "download_url": "https://github.com/kingofcrunchyroll/MonkeRealismPlus/releases/download/V2.0.5/MonkeRealism%2B.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Pull Mod",
+      "author": "krontopad",
+      "description": "pull mod gorilla tag",
+      "category": "Gameplay",
+      "repo": "krontopad/pull-mod-gorilla-tag",
+      "asset": "pull.dll",
+      "version": "pullmod",
+      "released": "2026-09-05",
+      "download_url": "https://github.com/krontopad/pull-mod-gorilla-tag/releases/download/pullmod/pull.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "RagdollMod",
+      "author": "InoxiGtag",
+      "description": "A mod for Gorilla Tag that lets you ragdoll like Garry's Mod",
+      "category": "Gameplay",
+      "repo": "InoxiGtag/RagdollMod",
+      "asset": "RagdollMod.dll",
+      "version": "1.1.0",
+      "released": "2026-06-02",
+      "download_url": "https://github.com/InoxiGtag/RagdollMod/releases/download/1.1.0/RagdollMod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Unknowns Sandbox",
+      "author": "recrewind",
+      "description": "Cool sandbox type mod made for gorilla tag, This is like monosandbox but better has a server list...",
+      "category": "Gameplay",
+      "repo": "recrewind/sandbox",
+      "asset": "UnknownsSandbox*.zip",
+      "version": "1.0.0",
+      "released": "2026-11-15",
+      "download_url": "https://github.com/recrewind/sandbox/releases/download/1.0.0/UnknownsSandbox1.0.0.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Twilight's Pull Mod",
+      "author": "SkidsVR",
+      "description": "A Gorilla Tag movement mod that lets you use a pull mechanic to enhance",
+      "category": "Gameplay",
+      "repo": "SkidsVR/Twilight-s-Pull-Mod",
+      "asset": "Twilight.s.Pull.Mod.dll",
+      "version": "mods",
+      "released": "2026-09-16",
+      "download_url": "https://github.com/SkidsVR/Twilight-s-Pull-Mod/releases/download/mods/Twilight.s.Pull.Mod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "WalkSimulator (ZlothY)",
+      "author": "ZlothY29IQ",
+      "description": "A mod originally made by KyleTheScientist for interacting with Gorilla Tag without the need for a...",
+      "category": "Gameplay",
+      "repo": "ZlothY29IQ/WalkSimulator",
+      "asset": "WalkSimulator.dll",
+      "version": "1.0.7",
+      "released": "2026-06-21",
+      "download_url": "https://github.com/ZlothY29IQ/WalkSimulator/releases/download/V1.0.7/WalkSimulator.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "WalkSimulator",
+      "author": "KyleTheScientist",
+      "description": "Gorilla Tag mod for playing without a headset",
+      "category": "Gameplay",
+      "repo": "KyleTheScientist/WalkSimulator",
+      "asset": "WalkSimulator-*.zip",
+      "version": "3.1.0",
+      "released": "2026-10-18",
+      "download_url": "https://github.com/KyleTheScientist/WalkSimulator/releases/download/v3.1.0/WalkSimulator-v3.1.0.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "WASD Fly",
+      "author": "itsreallyhex",
+      "description": "WASD Fly mod for gorilla tag without a menu",
+      "category": "Gameplay",
+      "repo": "itsreallyhex/WASD-Fly",
+      "asset": "Wasdfly.dll",
+      "version": "1",
+      "released": "2026-05-08",
+      "download_url": "https://github.com/itsreallyhex/WASD-Fly/releases/download/1/Wasdfly.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ApeAura",
+      "author": "WingVr",
+      "description": "Shader looks mod for Gorilla Tag: 14 shader looks with an in-game VR menu (BepInEx 5 + URP, Unity...",
+      "category": "Cosmetic",
+      "repo": "WingVr/ApeAura",
+      "asset": "ApeAura.dll",
+      "version": "1.1.1",
+      "released": "2026-12-22",
+      "download_url": "https://github.com/WingVr/ApeAura/releases/download/v1.1.1/ApeAura.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Bingus Nametags++",
+      "author": "Olibobs81",
+      "description": "Simple, customizable, and reliable nametag mod for Gorilla Tag",
+      "category": "Cosmetic",
+      "repo": "Olibobs81/BingusNametagsPlusPlus",
+      "asset": "BingusNametagsPlusPlus.BepInEx5.dll",
+      "version": "1.9.1",
+      "released": "2026-12-21",
+      "download_url": "https://github.com/Olibobs81/BingusNametagsPlusPlus/releases/download/1.9.1/BingusNametagsPlusPlus.BepInEx5.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ForeverCosmetx",
+      "author": "iiDkRemastered",
+      "description": "A mod for Gorilla Tag which unlocks every cosmetic locally",
+      "category": "Cosmetic",
+      "repo": "iiDkRemastered/ForeverCosmetxx",
+      "asset": "ForeverCosmetx.dll",
+      "version": "1.0.0",
+      "released": "2026-09-26",
+      "download_url": "https://github.com/iiDkRemastered/ForeverCosmetxx/releases/download/1.0.0/ForeverCosmetx.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaFlags",
+      "author": "ImDevUD",
+      "description": "Any flag on your Gorilla Tag flag: 300+ flags, plant, throw and climb (BepInEx mod)",
+      "category": "Cosmetic",
+      "repo": "ImDevUD/GorillaFlags",
+      "asset": "GorillaFlags-v126.zip",
+      "version": "126",
+      "released": "2026-11-12",
+      "download_url": "https://github.com/ImDevUD/GorillaFlags/releases/download/v126/GorillaFlags-v126.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaLegs",
+      "author": "PurpleMoonieee-Real",
+      "description": "A mod that makes your arms look like legs in Gorilla tag!",
+      "category": "Cosmetic",
+      "repo": "PurpleMoonieee-Real/GorillaLegs",
+      "asset": "LegsModUtilla.dll",
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "download_url": "https://github.com/PurpleMoonieee-Real/GorillaLegs/releases/download/v1.1.0/LegsModUtilla.dll",
+      "dependencies": [
+        "BepInEx",
+        "Utilla"
+      ]
+    },
+    {
+      "name": "GorillaShirts",
+      "author": "developer9998",
+      "description": "GorillaShirts is a mod for Gorilla Tag which gives players the ability to create their own custom...",
+      "category": "Cosmetic",
+      "repo": "developer9998/GorillaShirts",
+      "asset": "GorillaShirts.dll",
+      "version": "2.4.10",
+      "released": "2026-11-18",
+      "download_url": "https://github.com/developer9998/GorillaShirts/releases/download/2.4.10/GorillaShirts.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "LegsNotArms",
+      "author": "ZlothY29IQ",
+      "description": "Remake of the arms-as-legs mod.",
+      "category": "Cosmetic",
+      "repo": "ZlothY29IQ/LegsNotArms",
+      "asset": "LegsNotArms.dll",
+      "version": "2.0.0",
+      "released": "2026-11-26",
+      "download_url": "https://github.com/ZlothY29IQ/LegsNotArms/releases/download/V2.0.0/LegsNotArms.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Minecraft Nametags",
+      "author": "Estati",
+      "description": "A minecraft themed nametag mod for gorilla tag",
+      "category": "Cosmetic",
+      "repo": "Estati/MinecraftNametags",
+      "asset": "MinecraftNametags.dll",
+      "version": "2",
+      "released": "2026-07-29",
+      "download_url": "https://github.com/Estati/MinecraftNametags/releases/download/2/MinecraftNametags.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "OG Monke Fur",
+      "author": "Idgafay477",
+      "description": "OG Gorilla Tag monke fur, chest, lava & rock textures mod for BepInEx 5 with a glassy animated F6...",
+      "category": "Cosmetic",
+      "repo": "Idgafay477/OGMonkeFur",
+      "asset": "OGMonkeFur.dll",
+      "version": "gorilla,tag,mod,og,",
+      "released": "2026-12-22",
+      "download_url": "https://github.com/Idgafay477/OGMonkeFur/releases/download/gorilla%2Ctag%2Cmod%2Cog%2C/OGMonkeFur.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Original Player Model",
+      "author": "Progame-JR",
+      "description": "A BepInEx mod for Gorilla Tag (PC/Steam) that replaces the current player model with the original...",
+      "category": "Cosmetic",
+      "repo": "Progame-JR/Original-Player-Model-Mod",
+      "asset": "OldPlayerModel.dll",
+      "version": "3.1",
+      "released": "2026-12-27",
+      "download_url": "https://github.com/Progame-JR/Original-Player-Model-Mod/releases/download/3.1/OldPlayerModel.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "RGBMonke",
+      "author": "bgreaper23",
+      "description": "A Gorilla Tag Mod where your monke turns RGB for your screen only!",
+      "category": "Cosmetic",
+      "repo": "bgreaper23/RGBMonke",
+      "asset": "RGBMonke.dll",
+      "version": "Graphics/Tweaks",
+      "released": "2026-08-22",
+      "download_url": "https://github.com/bgreaper23/RGBMonke/releases/download/Graphics%2FTweaks/RGBMonke.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Sev's Better Nametags",
+      "author": "sevvy-wevvy",
+      "description": "A mod that makes nameplates in Gorilla Tag more customizable.",
+      "category": "Cosmetic",
+      "repo": "sevvy-wevvy/Sevs-Better-Nametags",
+      "asset": "Sevs.Better.Nametags.dll",
+      "version": "1.0.2",
+      "released": "2026-06-23",
+      "download_url": "https://github.com/sevvy-wevvy/Sevs-Better-Nametags/releases/download/1.0.2/Sevs.Better.Nametags.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Anarchy Casting Mod",
+      "author": "Verqs000",
+      "description": "Anarchy Casting Mod: a casting mod for Gorilla Tag (BepInEx 5)",
+      "category": "Camera",
+      "repo": "Verqs000/anarchy-casting-mod",
+      "asset": "AnarchyCastingMod-*.zip",
+      "version": "2.8.0",
+      "released": "2026-12-15",
+      "download_url": "https://github.com/Verqs000/anarchy-casting-mod/releases/download/v2.8.0/AnarchyCastingMod-2.8.0.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "FOV Changer",
+      "author": "taberdeanhary-maker",
+      "description": "A BepInEx mod for Gorilla Tag that lets you switch between First, Second, and Third Person camera...",
+      "category": "Camera",
+      "repo": "taberdeanhary-maker/Gorilla-FOV-Changer",
+      "asset": "Simple.FOV.Changer.dll",
+      "version": "GtagMod",
+      "released": "2026-07-22",
+      "download_url": "https://github.com/taberdeanhary-maker/Gorilla-FOV-Changer/releases/download/GtagMod/Simple.FOV.Changer.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkeFrames",
+      "author": "MonkeFrames",
+      "description": "Professional-grade keyframe-based camera animation tool for Gorilla Tag",
+      "category": "Camera",
+      "repo": "MonkeFrames/MonkeFrames",
+      "asset": "MonkeFrames.zip",
+      "version": "2.2",
+      "released": "2026-12-06",
+      "download_url": "https://github.com/MonkeFrames/MonkeFrames/releases/download/2.2/MonkeFrames.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Striker Cam Mod V2",
+      "author": "Striker-67",
+      "description": "this gorilla tag camera mod add a little camera into the world of monke game and provide much more...",
+      "category": "Camera",
+      "repo": "Striker-67/StrikerCamModV2",
+      "asset": "strikercammod.dll",
+      "version": "1.1.5",
+      "released": "2026-03-27",
+      "download_url": "https://github.com/Striker-67/StrikerCamModV2/releases/download/1.1.5/strikercammod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "The Bubbles Camera",
+      "author": "GTSBUBBLEPLAYSGT",
+      "description": "A BepInEx camera mod for Gorilla Tag with smooth first/third person, spectate, handheld, and...",
+      "category": "Camera",
+      "repo": "GTSBUBBLEPLAYSGT/The-Bubbles-Camera",
+      "asset": "The.Bubbles.Camera.dll",
+      "version": "1.1.0",
+      "released": "2026-10-15",
+      "download_url": "https://github.com/GTSBUBBLEPLAYSGT/The-Bubbles-Camera/releases/download/1.1.0/The.Bubbles.Camera.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Zetori",
+      "author": "g3nn3sis",
+      "description": "The best free all-in-one casting mod for Gorilla Tag.",
+      "category": "Camera",
+      "repo": "g3nn3sis/Zetori",
+      "asset": "Zetori-*.dll",
+      "version": "2.1.0",
+      "released": "2026-12-25",
+      "download_url": "https://github.com/g3nn3sis/Zetori/releases/download/v2.1.0/Zetori-2.1.0.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ArgonWeather",
+      "author": "AdrienPlaza",
+      "description": "Time-of-day and rain changer for Gorilla Tag, built on the Argon menu",
+      "category": "Utility",
+      "repo": "AdrienPlaza/ArgonWeather",
+      "asset": "ArgonWeather.dll",
+      "version": "1.3.0",
+      "released": "2026-10-19",
+      "download_url": "https://github.com/AdrienPlaza/ArgonWeather/releases/download/v1.3.0/ArgonWeather.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "BadTrackerMonke",
+      "author": "SFXGamez",
+      "description": "A Gorilla Tag Mod For Tracker Prevention",
+      "category": "Utility",
+      "repo": "SFXGamez/BadTrackerMonke",
+      "asset": "BadTrackerMonke.dll",
+      "version": "First",
+      "released": "2026-11-03",
+      "download_url": "https://github.com/SFXGamez/BadTrackerMonke/releases/download/First/BadTrackerMonke.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "BetterLogger",
+      "author": "poopoovr",
+      "description": "Gorilla Tag BepInEx Plugin that cleans your console and filters out useless log spam.",
+      "category": "Utility",
+      "repo": "poopoovr/BetterLogger",
+      "asset": "BetterLogger.dll",
+      "version": "1.0.0",
+      "released": "2026-09-29",
+      "download_url": "https://github.com/poopoovr/BetterLogger/releases/download/1.0.0/BetterLogger.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Bible Verse MOTD",
+      "author": "FrostyTagYT",
+      "description": "BepInEx mod for Gorilla Tag that replaces the stump Message of the Day board with Bible verses",
+      "category": "Utility",
+      "repo": "FrostyTagYT/BibleVerseMOTD",
+      "asset": "BibleVerseMOTD.dll",
+      "version": "1.2.1",
+      "released": "2026-06-20",
+      "download_url": "https://github.com/FrostyTagYT/BibleVerseMOTD/releases/download/v1.2.1/BibleVerseMOTD.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "CatClock",
+      "author": "elligurt",
+      "description": "A mod for Gorilla Tag that places a clock in Stump.",
+      "category": "Utility",
+      "repo": "elligurt/CatClock-Bepinex",
+      "asset": "CatClock.dll",
+      "version": "1.0.4",
+      "released": "2026-02-23",
+      "download_url": "https://github.com/elligurt/CatClock-Bepinex/releases/download/1.0.4/CatClock.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ClearMic REMASTER",
+      "author": "xynzhere",
+      "description": "Tired of people complaining about your mic? ClearMic REMASTER makes it clean, loud and natural.",
+      "category": "Utility",
+      "repo": "xynzhere/ClearMic-REMASTER",
+      "asset": "ClearMic.REMASTER.dll",
+      "version": "CMR-v1.3",
+      "released": "2026-12-01",
+      "download_url": "https://github.com/xynzhere/ClearMic-REMASTER/releases/download/CMR-v1.3/ClearMic.REMASTER.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "FernWatch",
+      "author": "FernGT",
+      "description": "a watch for gorilla tag that u can actually use",
+      "category": "Utility",
+      "repo": "FernGT/FernWatch",
+      "asset": "FernWatch.dll",
+      "version": "1.7.0",
+      "released": "2026-12-30",
+      "download_url": "https://github.com/FernGT/FernWatch/releases/download/v1.7.0/FernWatch.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ForeverSilence",
+      "author": "Source4Life",
+      "description": "A gtag mod that mutes people!",
+      "category": "Utility",
+      "repo": "Source4Life/ForeverSilence",
+      "asset": "ForeverSilence.dll",
+      "version": "Mods",
+      "released": "2026-05-03",
+      "download_url": "https://github.com/Source4Life/ForeverSilence/releases/download/Mods/ForeverSilence.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Gorilla Optimizer",
+      "author": "sevvy-wevvy",
+      "description": "A optimization mod for Gorilla Tag to make the game smoother with lots of configuration.",
+      "category": "Utility",
+      "repo": "sevvy-wevvy/Gorilla-Optimizer",
+      "asset": "GorillaOptimizer.dll",
+      "version": "1.2.0",
+      "released": "2026-06-22",
+      "download_url": "https://github.com/sevvy-wevvy/Gorilla-Optimizer/releases/download/1.2.0/GorillaOptimizer.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Discord Rich Presence",
+      "author": "TFSDemon",
+      "description": "Shows your Gorilla Tag status in Discord.",
+      "category": "Utility",
+      "repo": "TFSDemon/Gorilla-Tag-Discord-RPC",
+      "asset": "GorillaTagDiscordRPC.zip",
+      "version": "1.0.0",
+      "released": "2026-05-03",
+      "download_url": "https://github.com/TFSDemon/Gorilla-Tag-Discord-RPC/releases/download/1.0.0/GorillaTagDiscordRPC.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Leave and Join Random",
+      "author": "chillisili006-sketch",
+      "description": "Quickly leave your current room with B, press again to join a random one.",
+      "category": "Utility",
+      "repo": "chillisili006-sketch/Gorilla-Tag-Mod-Leave-and-Join-Random",
+      "asset": "leave_and_Join_Random.dll",
+      "version": "Gorilla_tag",
+      "released": "2026-08-12",
+      "download_url": "https://github.com/chillisili006-sketch/Gorilla-Tag-Mod-Leave-and-Join-Random/releases/download/Gorilla_tag/leave_and_Join_Random.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaAchievements",
+      "author": "lolcaf",
+      "description": "A BepInEx mod for Gorilla Tag that gives you achievements for making milestones in the game.",
+      "category": "Utility",
+      "repo": "lolcaf/GorillaAchievements",
+      "asset": "GorillaAchievements.dll",
+      "version": "1.1.0",
+      "released": "2026-10-04",
+      "download_url": "https://github.com/lolcaf/GorillaAchievements/releases/download/1.1.0/GorillaAchievements.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaDesktop",
+      "author": "ImDevUD",
+      "description": "A TV inside Gorilla Tag: apps, your PC screen and a VR keyboard (BepInEx mod)",
+      "category": "Utility",
+      "repo": "ImDevUD/GorillaDesktop",
+      "asset": "GorillaDesktop-*.zip",
+      "version": "6.2.0",
+      "released": "2026-11-12",
+      "download_url": "https://github.com/ImDevUD/GorillaDesktop/releases/download/v6.2.0/GorillaDesktop-v6.2.0.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaHeadpats",
+      "author": "developer9998",
+      "description": "Based on an older Gorilla Tag mod, rewritten and customizable",
+      "category": "Utility",
+      "repo": "developer9998/GorillaHeadpats",
+      "asset": "GorillaHeadpats.dll",
+      "version": "1.0.1",
+      "released": "2026-04-19",
+      "download_url": "https://github.com/developer9998/GorillaHeadpats/releases/download/1.0.1/GorillaHeadpats.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaHurouf",
+      "author": "musaed-dev",
+      "description": "Arabic text for Gorilla Tag: shaping, font, notifications, translations and auto-fix",
+      "category": "Utility",
+      "repo": "musaed-dev/GorillaHurouf",
+      "asset": "GorillaHurouf.dll",
+      "version": "0.1.0",
+      "released": "2026-10-17",
+      "download_url": "https://github.com/musaed-dev/GorillaHurouf/releases/download/v0.1.0/GorillaHurouf.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaInfoWatch",
+      "author": "developer9998",
+      "description": "GorillaInfoWatch is a utility mod for Gorilla Tag based on a smart watch used for accessing and...",
+      "category": "Utility",
+      "repo": "developer9998/GorillaInfoWatch",
+      "asset": "GorillaInfoWatch.dll",
+      "version": "1.1.7",
+      "released": "2026-06-29",
+      "download_url": "https://github.com/developer9998/GorillaInfoWatch/releases/download/1.1.7/GorillaInfoWatch.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Map Teleporter",
+      "author": "lolcaf",
+      "description": "A BepInEx mod for Gorilla Tag that lets you quickly teleport to any map you want!",
+      "category": "Utility",
+      "repo": "lolcaf/GorillaMapTeleporter-GT",
+      "asset": "GorillaMapTeleporter.dll",
+      "version": "1.0.1",
+      "released": "2026-09-04",
+      "download_url": "https://github.com/lolcaf/GorillaMapTeleporter-GT/releases/download/1.0.1/GorillaMapTeleporter.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaMirror",
+      "author": "skaifrx",
+      "description": "A client-side BepInEx mod for Gorilla Tag that lets you place a functional mirror anywhere you...",
+      "category": "Utility",
+      "repo": "skaifrx/GorillaMirror",
+      "asset": "GorillaMirror.dll",
+      "version": "1.0",
+      "released": "2026-12-01",
+      "download_url": "https://github.com/skaifrx/GorillaMirror/releases/download/v1.0/GorillaMirror.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaPad",
+      "author": "skaifrx",
+      "description": "Client-side smartwatch-style utility pad for Gorilla Tag (PCVR) - clock, headset battery, media...",
+      "category": "Utility",
+      "repo": "skaifrx/GorillaPad",
+      "asset": "GorillaPad.dll",
+      "version": "2.0",
+      "released": "2026-12-16",
+      "download_url": "https://github.com/skaifrx/GorillaPad/releases/download/v2.0/GorillaPad.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "bHaptics Support",
+      "author": "floh-bhaptics",
+      "description": "Basic bhaptics support for Gorilla Tag",
+      "category": "Utility",
+      "repo": "floh-bhaptics/GorillaTag_bhaptics",
+      "asset": "GorillaTag_bhaptics.zip",
+      "version": "3.1.1",
+      "released": "2026-12-27",
+      "download_url": "https://github.com/floh-bhaptics/GorillaTag_bhaptics/releases/download/v3.1.1/GorillaTag_bhaptics.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GorillaTracker",
+      "author": "ImDevUD",
+      "description": "Let friends follow you in Gorilla Tag: a live tracker with your room code in Discord, plus a DM...",
+      "category": "Utility",
+      "repo": "ImDevUD/GorillaTracker",
+      "asset": "GorillaTracker-*.zip",
+      "version": "1.6.0",
+      "released": "2026-11-27",
+      "download_url": "https://github.com/ImDevUD/GorillaTracker/releases/download/v1.6.0/GorillaTracker-v1.6.0.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Code Joiner",
+      "author": "FrostyTagYT",
+      "description": "BepInEx Code Joiner overlay for Gorilla Tag PC",
+      "category": "Utility",
+      "repo": "FrostyTagYT/GTagCodeJoiner",
+      "asset": "GTagCodeJoiner.dll",
+      "version": "1.3.1",
+      "released": "2026-06-16",
+      "download_url": "https://github.com/FrostyTagYT/GTagCodeJoiner/releases/download/v1.3.1/GTagCodeJoiner.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "GVR Metrics Tool",
+      "author": "FormerCow495560",
+      "description": "A customisable OVR Metrics Tool styled overlay that allows players to view their metrics such as...",
+      "category": "Utility",
+      "repo": "FormerCow495560/GVR-Metrics-Tool",
+      "asset": "GVRMetrics.dll",
+      "version": "1.2",
+      "released": "2026-12-14",
+      "download_url": "https://github.com/FormerCow495560/GVR-Metrics-Tool/releases/download/v1.2/GVRMetrics.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "I Hate Ghosts",
+      "author": "SmoothesHub",
+      "description": "Removes the ghost that goes \"Monke Monke Monke\"",
+      "category": "Utility",
+      "repo": "SmoothesHub/I-Hate-Ghosts",
+      "asset": "I.Hate.Ghosts.dll",
+      "version": "I-Hate-Ghosts-V1",
+      "released": "2026-11-05",
+      "download_url": "https://github.com/SmoothesHub/I-Hate-Ghosts/releases/download/I-Hate-Ghosts-V1/I.Hate.Ghosts.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MiniMod",
+      "author": "kinomonke",
+      "description": "In modded lobbies, you become tiny!",
+      "category": "Utility",
+      "repo": "kinomonke/MiniModGT",
+      "asset": "MiniModGT.dll",
+      "version": "1.0.4",
+      "released": "2025-04-03",
+      "download_url": "https://github.com/kinomonke/MiniModGT/releases/download/V1.0.4/MiniModGT.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "Monke Minimap",
+      "author": "lolcaf",
+      "description": "A BepInEx mod for Gorilla Tag that gives you a minimap showing the area around you and other...",
+      "category": "Utility",
+      "repo": "lolcaf/Monke-Minimap",
+      "asset": "MonkeMinimap.dll",
+      "version": "1.0.0",
+      "released": "2026-09-01",
+      "download_url": "https://github.com/lolcaf/Monke-Minimap/releases/download/1.0.0/MonkeMinimap.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkeMessaging",
+      "author": "Olibobs81",
+      "description": "An open source messaging mod for Gorilla Tag",
+      "category": "Utility",
+      "repo": "Olibobs81/MonkeMessaging",
+      "asset": "MonkeMessaging.dll",
+      "version": "1.2.0",
+      "released": "2026-12-30",
+      "download_url": "https://github.com/Olibobs81/MonkeMessaging/releases/download/v1.2.0/MonkeMessaging.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkeOS",
+      "author": "brady55435",
+      "description": "All-in-one Gorilla Tag PCVR BepInEx 5 mod suite in a single DLL - modern Gorilla Computer, live...",
+      "category": "Utility",
+      "repo": "brady55435/MonkeOS",
+      "asset": "MonkeOS-*.zip",
+      "version": "3.0.0",
+      "released": "2026-12-30",
+      "download_url": "https://github.com/brady55435/MonkeOS/releases/download/v3.0.0/MonkeOS-v3.0.0.zip",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkePhone",
+      "author": "developer9998",
+      "description": "MonkePhone is a utility mod for Gorilla Tag that provides various services to the player",
+      "category": "Utility",
+      "repo": "developer9998/MonkePhone",
+      "asset": "MonkePhone.dll",
+      "version": "1.0.10",
+      "released": "2026-11-11",
+      "download_url": "https://github.com/developer9998/MonkePhone/releases/download/1.0.10/MonkePhone.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "MonkeSkid",
+      "author": "Instel12",
+      "description": "A mod to skid custom map Luau in Gorilla Tag.",
+      "category": "Utility",
+      "repo": "Instel12/MonkeSkid",
+      "asset": "MonkeSkid.dll",
+      "version": "1.0.0",
+      "released": "2026-10-30",
+      "download_url": "https://github.com/Instel12/MonkeSkid/releases/download/1.0.0/MonkeSkid.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "QuickLeave",
+      "author": "quoote",
+      "description": "BepInEx mod for Gorilla Tag that allows you to quickly leave the room.",
+      "category": "Utility",
+      "repo": "quoote/QuickLeave",
+      "asset": "QuickLeave.dll",
+      "version": "1.0.0",
+      "released": "2026-05-14",
+      "download_url": "https://github.com/quoote/QuickLeave/releases/download/1.0.0/QuickLeave.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "RainRemover",
+      "author": "kaidevelopment",
+      "description": "BepInEx mod for Gorilla Tag that removes rain. Press R to toggle.",
+      "category": "Utility",
+      "repo": "kaidevelopment/RainRemoverMod",
+      "asset": "RainRemoverMod.dll",
+      "version": "1.0.5",
+      "released": "2026-11-02",
+      "download_url": "https://github.com/kaidevelopment/RainRemoverMod/releases/download/v1.0.5/RainRemoverMod.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "RankedCrossplay",
+      "author": "itsreallyhex",
+      "description": "Play Gorilla Tag ranked on PC against Quest players, at your real rank.",
+      "category": "Utility",
+      "repo": "itsreallyhex/RankedCrossplay",
+      "asset": "RankedCrossplay.dll",
+      "version": "1.0.0",
+      "released": "2026-11-07",
+      "download_url": "https://github.com/itsreallyhex/RankedCrossplay/releases/download/1.0.0/RankedCrossplay.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "RoomCodeDisplay",
+      "author": "Olibobs81",
+      "description": "A simple BepInEx mod for Gorilla Tag that shows your current room code on your desktop to be...",
+      "category": "Utility",
+      "repo": "Olibobs81/RoomCodeDisplay",
+      "asset": "RoomCodeDisplay.dll",
+      "version": "1.1",
+      "released": "2026-07-28",
+      "download_url": "https://github.com/Olibobs81/RoomCodeDisplay/releases/download/v1.1/RoomCodeDisplay.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ShushAll",
+      "author": "derhanoktav78-pixel",
+      "description": "A plugin for Gorilla Tag that mutes everybody in your lobby to give you peace.",
+      "category": "Utility",
+      "repo": "derhanoktav78-pixel/ShushAll",
+      "asset": "ShushAll.dll",
+      "version": "gorillatag",
+      "released": "2026-12-11",
+      "download_url": "https://github.com/derhanoktav78-pixel/ShushAll/releases/download/gorillatag/ShushAll.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "TwistyFPS",
+      "author": "hoovi1234",
+      "description": "Gorilla Tag frame-rate mod for weak PCs, with no gameplay advantage (BepInEx 5)",
+      "category": "Utility",
+      "repo": "hoovi1234/TwistyFPS",
+      "asset": [
+        "TwistyFPS-*.dll",
+        "TwistyUpscaler.dll"
+      ],
+      "version": "1.1.4",
+      "released": "2026-12-14",
+      "download_url": "https://github.com/hoovi1234/TwistyFPS/releases/download/v1.1.4/TwistyFPS-v1.1.4.dll",
+      "extra_urls": [
+        "https://github.com/hoovi1234/TwistyFPS/releases/download/v1.1.4/TwistyUpscaler.dll"
+      ],
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "ValyxJarvis",
+      "author": "itsreallyhex",
+      "description": "A free voice assistant for Gorilla Tag (PC, BepInEx): time, weather, cosmetic try-ons, travel...",
+      "category": "Utility",
+      "repo": "itsreallyhex/ValyxJarvis",
+      "asset": "ValyxJarvis.dll",
+      "version": "1.1.0",
+      "released": "2026-11-01",
+      "download_url": "https://github.com/itsreallyhex/ValyxJarvis/releases/download/v1.1.0/ValyxJarvis.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
+    },
+    {
+      "name": "VisibleGorilla",
+      "author": "picoskids",
+      "description": "Fixes your player going invisible when you open your SteamVR dashboard.",
+      "category": "Utility",
+      "repo": "picoskids/VisibleGorilla",
+      "asset": "visiblegorilla.dll",
+      "version": "1.0.0",
+      "released": "2026-09-21",
+      "download_url": "https://github.com/picoskids/VisibleGorilla/releases/download/v1.0.0/visiblegorilla.dll",
+      "dependencies": [
+        "BepInEx"
+      ]
     }
   ]
 }
